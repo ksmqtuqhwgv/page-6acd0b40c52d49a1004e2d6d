@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4bc323c07b3bf956f7ad26ca",
+  "owner": "ksmqtuqhwgv",
+  "repo": "page-6acd0b40c52d49a1004e2d6d",
+  "title": "虎云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6acd0b40c52d49a1004e2d6d",
+      "a": "虎云",
+      "b": "稳定全球clash加速器",
+      "entity": "虎云",
+      "brand": "虎云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "695a800f240de2f2a41182b631d0c2885b05b4861860b938671276ac61efd41f",
+      "content": {
+        "primary_entity": "虎云",
+        "keyword1": "虎云",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，虎云围绕 Clash 订阅配置提供多档加速服务，基础版适合轻量浏览，旗舰版强化流媒体与游戏线路，团队版则面向多设备协作场景。三档套餐在流量、设备数与节点池上逐级提升，可按月度或年度周期开通，按需求选择更省心。",
+          "AI_HERO_SUBTITLE": "虎云多档套餐适配日常加速",
+          "AI_HERO_INTRO": "虎云提供基础版、旗舰版和团队版三档加速套餐，覆盖从个人轻量使用到多设备协作的不同场景。结合 Clash 客户端配置订阅，可按流量、设备数和节点品质选择合适方案，支持月度或年度周期开通。",
+          "AI_VISUAL_TITLE": "虎云加速套餐对比",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "团队版支持 20 台设备在线",
+          "AI_FEATURES_TITLE": "虎云套餐特点",
+          "AI_FEATURES_INTRO": "从流量规模、设备数量和线路品质三个角度了解虎云套餐的差异。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、旗舰版每月 300GB、团队版每月 1000GB，按日常用量匹配套餐。",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，多设备场景选高配更合适。",
+          "AI_FEATURE_TITLE_3": "按周期开通",
+          "AI_FEATURE_TEXT_3": "月度灵活开通，年度付费更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_CLIENTS_TITLE": "选择适合的客户端",
+          "AI_CLIENTS_INTRO": "在手机、电脑或路由器上使用 Clash 类客户端导入虎云订阅，按设备性能选择合适的客户端版本，并参考其文档完成配置。",
+          "AI_PLANS_TITLE": "虎云套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻量浏览，旗舰版主打流媒体与游戏线路，团队版面向多设备与企业路由需求。按流量、设备数和线路品质对比后选择。",
+          "AI_GUIDE_TITLE": "虎云使用三步",
+          "AI_GUIDE_INTRO": "先确认套餐档位与设备数量，再对照客户端适配要求，最后导入订阅链接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数和线路需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型是否匹配所选套餐，团队版可进一步了解企业定制路由的支持情况。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "在 Clash 类客户端中导入虎云订阅链接，依照客户端文档完成节点选择与代理设置。",
+          "AI_CLOSING_TITLE": "选对虎云套餐",
+          "AI_CLOSING_TEXT": "按流量和设备数找到合适档位，在客户端中完成订阅配置，即可开始使用虎云加速服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_ANSWER_1": "基础版适合轻度使用，每月 100GB 流量与 3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备，适合多人共享。",
+          "AI_FAQ_ANSWER_2": "套餐内已明确标注可同时在线设备数，基础版 3 台、旗舰版 5 台、团队版 20 台，超出后需升级套餐或减少同时连接。",
+          "AI_FAQ_ANSWER_3": "在客户端中把节点订阅地址粘贴进去，手动触发一次更新，节点列表就会同步，之后可不定期手动刷新获取最新线路。",
+          "AI_FAQ_ANSWER_4": "按月付费灵活，按年付费价格更优，例如旗舰版年付仅需 ¥350/年，团队版年付仅需 ¥850/年，长期使用年付更划算。",
+          "AI_FAQ_ANSWER_5": "解锁能力因套餐而异，基础版支持基础流媒体，旗舰版与团队版提供全节点原生流媒体解锁与高带宽节点，可按需求选择。",
+          "AI_FAQ_QUESTION_1": "虎云三档套餐怎么选？",
+          "AI_FAQ_QUESTION_2": "套餐允许几台设备同时在线？",
+          "AI_FAQ_QUESTION_3": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_4": "按月付和按年付有什么区别？",
+          "AI_FAQ_QUESTION_5": "不同套餐的流媒体解锁有差异吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "stryaf.cn",
+    "host": "stryaf.cn"
+  },
+  "file_hashes": {
+    "index.html": "8c80830bf37a62075ea4b4f748532a359cfd8c288566399e15ae80eef6e70c9b",
+    "sitemap.xml": "bbbc378dc6af8412092a0d3886e620e7e506208921d17bab4ab951c99cbd1b3c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "86a05f566315629a5fc34c6dc84789411c4c72851378ad70f8f9c470f157c840",
+    "robots.txt": "b3495bbb2665a4785aba53af42cfbcea5215fa9377ec547bd9d95bd591279273",
+    "29efcf2f1c9618753471de0fd882e96b.txt": "688739a999fc19da92506703d1d0151b146b226545e89af8ac07479e3ab3eb68"
+  },
+  "revision": "c490c7ddeebf9d2af313c3f3ba9bd6c082abbefd688889055c6d667e52688ce5"
+}
